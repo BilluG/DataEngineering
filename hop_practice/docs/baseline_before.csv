@@ -1,0 +1,14 @@
+"check_name","issue_rows"
+"orders_unknown_customer",3
+"orders_unknown_store",0
+"order_items_unknown_product",2
+"order_items_unknown_order",10
+"inventory_negative_qty",2
+"customers_blank_email",16
+"customers_malformed_email",2
+"customers_untrimmed_text",13
+"customers_mixed_case_names",15
+"customers_blank_tier",8
+"shipments_unknown_order",2
+"shipments_missing_weight",1
+"shipments_missing_pincode",1
