@@ -1,0 +1,12 @@
+Apache Hop practice batches
+batch_01 = original files (full year 2025 history load)
+batch_02..05 = Jan..Apr 2026, incremental batches. Load in order.
+
+Planted issues (find them with Hop steps):
+b02: 2 duplicate order_items rows; store S003 renamed; 2 new stores; product price changes; customer updates
+b03: 3 orders with DD-MM-YYYY dates; 2 negative inventory rows
+b04: order_items with quantity -1, -2, 0, 0; malformed emails in customers; store S006 renamed
+b05: 3 orders with unknown customer C9999; 2 order_items with unknown product P9999
+All batches: customers have blank emails/tier, mixed case, extra spaces, exact duplicate rows;
+orders files end with status-change rows for earlier SHIPPED orders (same order_id = upsert);
+products and customers files contain updates to existing IDs.

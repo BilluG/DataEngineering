@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,size,color,unit_price_inr,unit_cost_inr
+P0049,Hanes Hoodie 49,Hoodies,Hanes,S,Red,1609,851.1
+P0050,Champion T-Shirt 50,T-Shirts,Champion,S,Black,489,277.05
+P0051,Hanes Sock 51,Socks,Hanes,XL,Black,259,120.17
+P0052,Hanes Innerwear 52,Innerwear,Hanes,XL,Black,259,165.63
+P0053,Champion Jean 53,Jeans,Champion,L,Grey,1089,611.29
+P0054,Gildan Jean 54,Jeans,Gildan,M,Black,2109,998.73
+P0038,Champion Innerwear 38,Innerwear,Bonds,S,White,441,223.78
+P0037,Hanes Innerwear 37,Innerwear,Hanes,M,White,555,343.77
+P0041,Hanes Jacket 41,Jackets,Gildan,S,Black,2600,1859.77
+P0013,Gildan Jean 13,Jeans,Champion,XL,Grey,1943,1349.97

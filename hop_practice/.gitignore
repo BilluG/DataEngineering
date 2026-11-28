@@ -1,0 +1,12 @@
+# Hop runtime output (generated each run)
+rejects/*
+!rejects/.gitkeep
+
+# Database connection holds credentials - never commit
+metadata/rdbms/
+
+# Local/editor/OS files
+.hop/
+*.log
+Thumbs.db
+.vscode/

@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,size,color,unit_price_inr,unit_cost_inr
+P0055,Gildan Jacket 55,Jackets,Gildan,S,Black,3289,2132.24
+P0056,Bonds Jacket 56,Jackets,Bonds,S,Grey,2719,1599.49
+P0057,Champion T-Shirt 57,T-Shirts,Champion,L,Grey,469,221.06
+P0058,Gildan Sock 58,Socks,Gildan,XL,White,169,106.87
+P0059,Bonds T-Shirt 59,T-Shirts,Bonds,M,Navy,569,320.17
+P0060,Champion Hoodie 60,Hoodies,Champion,L,Red,2639,1198.75
+P0028,Hanes Sock 28,Socks,Champion,M,Black,225,96.73
+P0047,Hanes Jacket 47,Jackets,Hanes,M,Red,2140,1104.44
+P0025,Bonds Sock 25,Socks,Champion,L,Red,355,161.08
+P0011,Champion Jean 11,Jeans,Gildan,S,White,2035,1019.7

@@ -1,0 +1,5 @@
+# Ignore everything at this level except the projects listed below
+/*
+!/.gitignore
+!/README.md
+!/hop_practice/

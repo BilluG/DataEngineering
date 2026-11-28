@@ -1,0 +1,4 @@
+store_id,store_name,city,state,region,open_date
+S011,Jaipur Mall Store,Jaipur,Rajasthan,North,2026-01-01
+S012,Lucknow Central Store,Lucknow,Uttar Pradesh,North,2026-01-01
+S003,Delhi Flagship Store,Delhi,Delhi,North,2018-02-21

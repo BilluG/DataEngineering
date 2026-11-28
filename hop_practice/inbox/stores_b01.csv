@@ -1,0 +1,11 @@
+store_id,store_name,city,state,region,open_date
+S001,Mumbai Central Store,Mumbai,Maharashtra,West,2021-08-02
+S002,Pune Central Store,Pune,Maharashtra,West,2018-08-17
+S003,Delhi Central Store,Delhi,Delhi,North,2018-02-21
+S004,Chandigarh Central Store,Chandigarh,Chandigarh,North,2022-02-27
+S005,Bengaluru Central Store,Bengaluru,Karnataka,South,2019-07-18
+S006,Chennai Central Store,Chennai,Tamil Nadu,South,2019-05-17
+S007,Hyderabad Central Store,Hyderabad,Telangana,South,2019-04-03
+S008,Kolkata Central Store,Kolkata,West Bengal,East,2018-10-13
+S009,Bhubaneswar Central Store,Bhubaneswar,Odisha,East,2022-02-17
+S010,Ahmedabad Central Store,Ahmedabad,Gujarat,West,2018-07-29
